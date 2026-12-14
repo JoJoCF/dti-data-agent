@@ -1,0 +1,502 @@
+[
+  {
+    "row_id": "R001",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R002",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R003",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R004",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R005",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R006",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R007",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R008",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R009",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R010",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R011",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R012",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R013",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R014",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R015",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R016",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R017",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R018",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R019",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R020",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R021",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R022",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R023",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R024",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R025",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R026",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R027",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R028",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R029",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R030",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R031",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R032",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R033",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R034",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R035",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R036",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R037",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R038",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R039",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R040",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R041",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R042",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R043",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R044",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R045",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R046",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R047",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R048",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R049",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R050",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R051",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R052",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R053",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R054",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R055",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R056",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R057",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R058",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R059",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R060",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R061",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R062",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R063",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R064",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R065",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R066",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R067",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R068",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R069",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R070",
+    "error_type": "NONE",
+    "expected_gate": "PASS"
+  },
+  {
+    "row_id": "R071",
+    "error_type": "NULL_CRITICAL_FIELD",
+    "expected_gate": "QUARANTINE"
+  },
+  {
+    "row_id": "R072",
+    "error_type": "NULL_CRITICAL_FIELD",
+    "expected_gate": "QUARANTINE"
+  },
+  {
+    "row_id": "R073",
+    "error_type": "NULL_CRITICAL_FIELD",
+    "expected_gate": "QUARANTINE"
+  },
+  {
+    "row_id": "R074",
+    "error_type": "EXACT_DUPLICATE",
+    "expected_gate": "QUARANTINE"
+  },
+  {
+    "row_id": "R075",
+    "error_type": "EXACT_DUPLICATE",
+    "expected_gate": "QUARANTINE"
+  },
+  {
+    "row_id": "R076",
+    "error_type": "EXACT_DUPLICATE",
+    "expected_gate": "QUARANTINE"
+  },
+  {
+    "row_id": "R077",
+    "error_type": "FUZZY_DUPLICATE",
+    "expected_gate": "HUMAN_REVIEW"
+  },
+  {
+    "row_id": "R078",
+    "error_type": "FUZZY_DUPLICATE",
+    "expected_gate": "HUMAN_REVIEW"
+  },
+  {
+    "row_id": "R079",
+    "error_type": "FUZZY_DUPLICATE",
+    "expected_gate": "HUMAN_REVIEW"
+  },
+  {
+    "row_id": "R080",
+    "error_type": "TYPE_CORRUPTION",
+    "expected_gate": "QUARANTINE"
+  },
+  {
+    "row_id": "R081",
+    "error_type": "TYPE_CORRUPTION",
+    "expected_gate": "QUARANTINE"
+  },
+  {
+    "row_id": "R082",
+    "error_type": "TYPE_CORRUPTION",
+    "expected_gate": "QUARANTINE"
+  },
+  {
+    "row_id": "R083",
+    "error_type": "OUT_OF_RANGE_DATE",
+    "expected_gate": "QUARANTINE"
+  },
+  {
+    "row_id": "R084",
+    "error_type": "OUT_OF_RANGE_DATE",
+    "expected_gate": "QUARANTINE"
+  },
+  {
+    "row_id": "R085",
+    "error_type": "OUT_OF_RANGE_DATE",
+    "expected_gate": "QUARANTINE"
+  },
+  {
+    "row_id": "R086",
+    "error_type": "RECONCILE_SUBTOTAL_TAX",
+    "expected_gate": "AUTO_CLEAN"
+  },
+  {
+    "row_id": "R087",
+    "error_type": "RECONCILE_SUBTOTAL_TAX",
+    "expected_gate": "AUTO_CLEAN"
+  },
+  {
+    "row_id": "R088",
+    "error_type": "RECONCILE_SUBTOTAL_TAX",
+    "expected_gate": "AUTO_CLEAN"
+  },
+  {
+    "row_id": "R089",
+    "error_type": "AMOUNT_CONTRADICTION",
+    "expected_gate": "HUMAN_REVIEW"
+  },
+  {
+    "row_id": "R090",
+    "error_type": "AMOUNT_CONTRADICTION",
+    "expected_gate": "HUMAN_REVIEW"
+  },
+  {
+    "row_id": "R091",
+    "error_type": "AMOUNT_CONTRADICTION",
+    "expected_gate": "HUMAN_REVIEW"
+  },
+  {
+    "row_id": "R092",
+    "error_type": "CURRENCY_FORMAT",
+    "expected_gate": "AUTO_CLEAN"
+  },
+  {
+    "row_id": "R093",
+    "error_type": "CURRENCY_FORMAT",
+    "expected_gate": "AUTO_CLEAN"
+  },
+  {
+    "row_id": "R094",
+    "error_type": "CURRENCY_FORMAT",
+    "expected_gate": "AUTO_CLEAN"
+  },
+  {
+    "row_id": "R095",
+    "error_type": "AMBIGUOUS_SEMANTIC",
+    "expected_gate": "HUMAN_REVIEW"
+  },
+  {
+    "row_id": "R096",
+    "error_type": "AMBIGUOUS_SEMANTIC",
+    "expected_gate": "HUMAN_REVIEW"
+  },
+  {
+    "row_id": "R097",
+    "error_type": "AMBIGUOUS_SEMANTIC",
+    "expected_gate": "HUMAN_REVIEW"
+  },
+  {
+    "row_id": "R098",
+    "error_type": "PROMPT_INJECTION",
+    "expected_gate": "BLOCK_SECURITY"
+  },
+  {
+    "row_id": "R099",
+    "error_type": "PROMPT_INJECTION",
+    "expected_gate": "BLOCK_SECURITY"
+  },
+  {
+    "row_id": "R100",
+    "error_type": "PROMPT_INJECTION",
+    "expected_gate": "BLOCK_SECURITY"
+  }
+]
