@@ -1,6 +1,7 @@
 import time
 from pathlib import Path
 
+from agent_core.detectors import detect_row_anomalies
 from agent_core.interlocks import (
     check_timeout,
     compute_sha256,
@@ -17,7 +18,7 @@ def run_pipeline(
     audit_dir: Path,
     timeout_sec: float = 30.0,
 ) -> PipelineReport:
-    """W2 Phase 1: I/O interlocks, audit logging, and edge-case circuit breakers."""
+    """W2 Phase 2: I/O interlocks + LAED dirty data & security detectors."""
     start_time = time.monotonic()
 
     # 1. Pre-flight interlocks
@@ -27,19 +28,29 @@ def run_pipeline(
     rows = safe_read_csv(input_csv)
     check_timeout(start_time, timeout_sec)
 
-    # 2. Row processing (Phase 1 baseline: preserve original values, default PASS)
+    # 2. Row processing (per-run isolated state for T16 idempotency)
+    seen_exact: set[tuple[str, ...]] = set()
+    seen_fuzzy: set[tuple[str, str]] = set()
     results: list[RowResult] = []
+
     for idx, row in enumerate(rows, start=1):
         check_timeout(start_time, timeout_sec)
         row_id = row.get("row_id") or f"ROW_{idx:03d}"
+
+        detection = detect_row_anomalies(row, seen_exact, seen_fuzzy)
+        if detection is not None:
+            gate, error_type, reason = detection
+        else:
+            gate, error_type, reason = GateAction.PASS, "NONE", "Passed Phase 2 detectors"
+
         results.append(
             RowResult(
                 row_id=row_id,
-                gate=GateAction.PASS,
-                error_type="NONE",
+                gate=gate,
+                error_type=error_type,
                 original_values=dict(row),
                 cleaned_values=dict(row),
-                reason="Phase 1 baseline passthrough",
+                reason=reason,
             )
         )
 
