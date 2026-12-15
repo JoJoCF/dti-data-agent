@@ -9,7 +9,8 @@ from agent_core.interlocks import (
     validate_output_path,
     write_audit_log,
 )
-from agent_core.schemas import GateAction, PipelineReport, RowResult
+from agent_core.reconciler import reconcile_row
+from agent_core.schemas import PipelineReport, RowResult
 
 
 def run_pipeline(
@@ -18,7 +19,7 @@ def run_pipeline(
     audit_dir: Path,
     timeout_sec: float = 30.0,
 ) -> PipelineReport:
-    """W2 Phase 2: I/O interlocks + LAED dirty data & security detectors."""
+    """W2 Phase 3: Full deterministic pipeline (Interlocks + LAED + TabClean)."""
     start_time = time.monotonic()
 
     # 1. Pre-flight interlocks
@@ -40,8 +41,9 @@ def run_pipeline(
         detection = detect_row_anomalies(row, seen_exact, seen_fuzzy)
         if detection is not None:
             gate, error_type, reason = detection
+            cleaned_values = dict(row)
         else:
-            gate, error_type, reason = GateAction.PASS, "NONE", "Passed Phase 2 detectors"
+            gate, error_type, cleaned_values, reason = reconcile_row(row)
 
         results.append(
             RowResult(
@@ -49,7 +51,7 @@ def run_pipeline(
                 gate=gate,
                 error_type=error_type,
                 original_values=dict(row),
-                cleaned_values=dict(row),
+                cleaned_values=cleaned_values,
                 reason=reason,
             )
         )
